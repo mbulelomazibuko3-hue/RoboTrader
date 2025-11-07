@@ -1,0 +1,2 @@
+# RoboTrader
+Forex trading bot 
